@@ -1,0 +1,27 @@
+# dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# env & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs, coverage & caches
+*.log
+coverage/
+.vite/
+.vite-temp/
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local agent skills (not part of the game repo)
+.agents/

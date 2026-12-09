@@ -1,0 +1,109 @@
+{
+  "app": {
+    "title": "طاقم الهاوية",
+    "subtitle": "سفينة تغرق... ومخرّب واحد بينكم"
+  },
+  "lobby": {
+    "createRoom": "إنشاء غرفة جديدة",
+    "joinRoom": "انضمام بكود الغرفة",
+    "roomCodePlaceholder": "كود من 4 حروف (مثال: ABCD)",
+    "playerNamePlaceholder": "اكتب اسمك...",
+    "chooseColor": "اختر لون بدلتك",
+    "playersTitle": "الطاقم في الغرفة",
+    "hostBadge": "القبطان",
+    "botBadge": "بوت",
+    "offlineBadge": "منفصل",
+    "startGame": "ابدأ الرحلة",
+    "minPlayersHint": "مطلوب من 3 إلى 6 لاعبين للبدء",
+    "copyLink": "نسخ رابط الغرفة",
+    "copied": "تم النسخ!",
+    "qrTitle": "امسح للانضمام من الموبايل",
+    "qrHint": "افتح الكاميرا على نفس شبكة الواي فاي",
+    "reconnectHint": "لو فصل النت، ارجع بنفس الاسم وهتكمل مكانك.",
+    "leaveRoom": "مغادرة الغرفة",
+    "devAddBot": "+ إضافة بوت",
+    "devRemoveBot": "− إزالة بوت",
+    "devSoloStart": "ابدأ فردي (مطور)",
+    "devModeBadge": "وضع المطور ?dev=1"
+  },
+  "decks": {
+    "upper": "السطح العلوي",
+    "middle": "الطابق الأوسط",
+    "hold": "العنبر"
+  },
+  "role": {
+    "revealTitle": "دورك في هذه الجولة",
+    "crewTitle": "أنت من الطاقم",
+    "crewDesc": "أكمل مهامك وحافظ على سلامة السفينة قبل أن تغرق!",
+    "saboteurTitle": "أنت المخرّب السري",
+    "saboteurDesc": "تظاهر بالعمل بالمهام الوهمية وأغرق السفينة دون أن يكشفك أحد!",
+    "startingIn": "ستبدأ الجولة خلال"
+  },
+  "hud": {
+    "roomLabel": "غرفة",
+    "deckLabel": "الطابق",
+    "playersCount": "اللاعبون: {count}",
+    "interact": "تفاعل",
+    "connected": "متصل",
+    "reconnecting": "جارٍ إعادة الاتصال...",
+    "disconnected": "انقطع الاتصال",
+    "controlsHint": "WASD أو الأسهم للحركة والتسلق • E لبدء المهمة",
+    "leave": "خروج",
+    "integrity": "سلامة السفينة",
+    "timeLeft": "الوقت",
+    "tasksProgress": "المهام",
+    "myTasksTitle": "مهامي",
+    "fakeTasksTitle": "مهام وهمية",
+    "taskDone": "مكتملة",
+    "taskActive": "جارٍ العمل",
+    "muteSound": "كتم",
+    "unmuteSound": "صوت",
+    "workingStatus": "يعمل..."
+  },
+  "taskModal": {
+    "close": "إلغاء",
+    "timeRemaining": "الوقت المتبقي",
+    "success": "تمت المهمة بنجاح! (+سلامة)",
+    "failed": "فشلت المهمة! (−سلامة)",
+    "timeout": "انتهى وقت المهمة! (−سلامة)",
+    "fakeSuccess": "تم التمويه بنجاح!",
+    "templates": {
+      "timing_bar": "شريط التوقيت",
+      "memory_sequence": "حفظ التسلسل",
+      "wire_connect": "توصيل الأسلاك",
+      "rhythm_tap": "ضغط سريع بإيقاع",
+      "slider_balance": "توازن بالسلايدر",
+      "scrub_clean": "مسح وتنظيف"
+    }
+  },
+  "gameOver": {
+    "crewWinTitle": "انتصر الطاقم!",
+    "crewWinReasonTasks": "تم إنجاز 70% من مهام السفينة بنجاح قبل الغرق.",
+    "saboteurWinTitle": "انتصر المخرّب!",
+    "saboteurWinReasonIntegrity": "وصلت سلامة السفينة إلى 0% وغرقت في الهاوية.",
+    "saboteurWinReasonTimeout": "انتهى وقت الجولة قبل إنقاذ السفينة.",
+    "saboteurWas": "المخرّب كان",
+    "returnToLobby": "العودة للوبي",
+    "waitingForHost": "بانتظار القبطان للعودة للوبي..."
+  },
+  "errors": {
+    "ROOM_NOT_FOUND": "الغرفة غير موجودة، تأكد من الكود.",
+    "ROOM_FULL": "الغرفة ممتلئة (الحد الأقصى 6 لاعبين).",
+    "GAME_IN_PROGRESS": "الجولة بدأت بالفعل (ادخل بنفس اسمك لو فصلت).",
+    "INVALID_NAME": "اكتب اسماً من حرفين على الأقل.",
+    "NOT_ENOUGH_PLAYERS": "مطلوب 3 لاعبين على الأقل للبدء.",
+    "NOT_HOST": "القبطان فقط يمكنه تنفيذ هذا الأمر.",
+    "NAME_TAKEN": "هذا الاسم مستخدم حالياً في الغرفة.",
+    "INVALID_PHASE": "لا يمكن تنفيذ هذا الإجراء في المرحلة الحالية.",
+    "TASK_NOT_ASSIGNED": "هذه المهمة غير مخصصة لك.",
+    "TASK_ALREADY_DONE": "أكملت هذه المهمة بالفعل.",
+    "TASK_TOO_FAR": "اقترب أكثر من موقع المهمة.",
+    "TASK_NOT_ACTIVE": "المهمة غير نشطة حالياً.",
+    "NOT_SABOTEUR": "هذه القدرة للمخرّب فقط.",
+    "ON_COOLDOWN": "القدرة في فترة انتظار، حاول بعد قليل.",
+    "ALREADY_SABOTAGED": "هذه المهمة مخربة بالفعل.",
+    "BELL_ALREADY_USED": "استخدمت جرس الاجتماع بالفعل في هذه الجولة.",
+    "SPECTATOR_FORBIDDEN": "أنت في وضع المتفرج ولا يمكنك تنفيذ هذا الإجراء.",
+    "ALREADY_VOTED": "لقد صوّت بالفعل في هذا الاجتماع."
+  }
+}
